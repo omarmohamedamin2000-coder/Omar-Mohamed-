@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Omar Mohamed — Frontend Developer</title>
+
+  <meta
+    name="description"
+    content="Omar Mohamed — frontend developer, builder, and data enthusiast."
+  >
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+
+  <nav class="site-nav">
+
+    <div class="nav-inner">
+
+      <a href="index.html" class="brand">
+        <span class="brand-pulse"></span>
+        Omar Mohamed
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+
+        <li>
+          <a
+            href="index.html"
+            data-en="Home"
+            data-ar="الرئيسية"
+          >
+            Home
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="why.html"
+            data-en="Why Me"
+            data-ar="ليه أنا"
+          >
+            Why Me
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="work.html"
+            data-en="Work"
+            data-ar="أعمالي"
+          >
+            Work
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="contact.html"
+            data-en="Contact"
+            data-ar="تواصل"
+          >
+            Contact
+          </a>
+        </li>
+
+      </ul>
+
+      <div class="nav-right">
+
+        <div class="lang-toggle">
+
+          <button
+            type="button"
+            data-lang="en"
+            aria-label="English"
+          >
+            EN
+          </button>
+
+          <button
+            type="button"
+            data-lang="ar"
+            aria-label="Arabic"
+          >
+            عربي
+          </button>
+
+        </div>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+
+      <div class="signal-line">
+        <span class="pulse"></span>
+        <span class="pulse"></span>
+      </div>
+
+    </div>
+
+  </nav>
+
+
+  <!-- ================= HERO ================= -->
+
+  <header class="hero">
+
+    <div class="hero-copy reveal">
+
+      <p
+        class="eyebrow"
+        data-en="Frontend Developer · Builder · Data Enthusiast"
+        data-ar="مطور واجهات · باني · مهتم بالبيانات"
+      >
+        Frontend Developer · Builder · Data Enthusiast
+      </p>
+
+      <h1>
+        <span
+          data-en="Turning"
+          data-ar="أنا ببني"
+        >
+          I turn
+        </span>
+
+        <span
+          class="glow"
+          data-en="ideas into Imapct."
+          data-ar="حاجات بتشتغل فعلًا."
+        >
+          ideas into real-world solutions.
+        </span>
+      </h1>
+
+      <p
+        class="hero-text"
+        data-en="I'm Omar Mohamed — a frontend developer who enjoys turning ideas into real interfaces, while bringing a growing data mindset into the way I solve problems."
+        data-ar="أنا عمر محمد — مطور واجهات أمامية بحب أحول الأفكار لواجهات ومشاريع حقيقية، ومع الوقت بطور عقلية تحليل البيانات في طريقة حلي للمشكلات."
+      >
+        I'm Omar Mohamed — a frontend developer who enjoys turning ideas into real interfaces, while bringing a growing data mindset into the way I solve problems.
+      </p>
+
+      <div class="hero-actions">
+
+        <a
+          href="work.html"
+          class="btn btn-primary"
+          data-en="View My Work ↗"
+          data-ar="شوف أعمالي ↗"
+        >
+          View My Work ↗
+        </a>
+
+        <a
+          href="why.html"
+          class="btn btn-ghost"
+          data-en="Why Me"
+          data-ar="ليه أنا"
+        >
+          Why Me
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <!-- HERO VISUAL -->
+
+    <div class="hero-visual reveal">
+
+      <svg
+        viewBox="0 0 400 400"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true"
+      >
+
+        <circle
+          cx="200"
+          cy="200"
+          r="95"
+          fill="none"
+          stroke="rgba(23,52,48,.75)"
+          stroke-width="1"
+        />
+
+        <circle
+          cx="200"
+          cy="200"
+          r="135"
+          fill="none"
+          stroke="rgba(23,52,48,.4)"
+          stroke-width="1"
+        />
+
+        <path
+          class="axon"
+          d="M200 200 L80 100"
+        />
+
+        <path
+          class="axon"
+          d="M200 200 L320 90"
+        />
+
+        <path
+          class="axon"
+          d="M200 200 L80 310"
+        />
+
+        <path
+          class="axon"
+          d="M200 200 L320 310"
+        />
+
+        <path
+          class="axon"
+          d="M200 200 L200 55"
+        />
+
+        <path
+          class="axon"
+          d="M200 200 L200 345"
+        />
+
+        <path
+          class="axon-live"
+          d="M200 200 L320 90"
+        />
+
+        <circle
+          class="node"
+          cx="200"
+          cy="200"
+          r="12"
+        />
+
+        <circle
+          class="node-dim"
+          cx="80"
+          cy="100"
+          r="6"
+        />
+
+        <circle
+          class="node"
+          cx="320"
+          cy="90"
+          r="7"
+        />
+
+        <circle
+          class="node-dim"
+          cx="80"
+          cy="310"
+          r="6"
+        />
+
+        <circle
+          class="node-dim"
+          cx="320"
+          cy="310"
+          r="6"
+        />
+
+        <circle
+          class="node"
+          cx="200"
+          cy="55"
+          r="5"
+        />
+
+        <circle
+          class="node-dim"
+          cx="200"
+          cy="345"
+          r="5"
+        />
+
+      </svg>
+
+    </div>
+
+  </header>
+
+
+  <!-- ================= STATS ================= -->
+
+  <section class="signal-stats">
+
+    <div class="stat-card reveal">
+
+      <span
+        class="stat-number counter"
+        data-target="3"
+      >
+        00
+      </span> +
+
+      <span
+        class="stat-label"
+        data-en="Ventures Co-Founded"
+        data-ar="مشاريع شاركت في تأسيسها"
+      >
+        Ventures Co-Founder
+      </span>
+
+      <span class="stat-status">
+        <span class="status-dot"></span>
+        BUILT
+      </span>
+
+    </div>
+
+
+    <div class="stat-card reveal">
+
+      <span
+        class="stat-number counter"
+        data-target="50"
+      >
+        00
+      </span>+
+
+      <span
+        class="stat-label"
+        data-en="Live Projects"
+        data-ar="مشاريع منشورة"
+      >
+        Live Projects
+      </span>
+
+      <span class="stat-status">
+        <span class="status-dot"></span>
+        LIVE
+      </span>
+
+    </div>
+
+
+    <div class="stat-card reveal">
+
+      <span
+        class="stat-number counter"
+        data-target="3"
+      >
+        00
+      </span>+
+
+      <span
+        class="stat-label"
+        data-en="Core Build Principles"
+        data-ar="مبادئ أساسية في البناء"
+      >
+        Core Build Principles
+      </span>
+
+      <span class="stat-status">
+        <span class="status-dot"></span>
+        BUILD · DATA · LEAD
+      </span>
+
+    </div>
+
+
+    <div class="stat-card reveal">
+
+      <span class="stat-number cert-number">
+        5
+      </span>+
+
+      <span
+        class="stat-label"
+        data-en="Certified"
+        data-ar="معتمد من اكثر من جهة"
+      >
+        DECI Certified
+      </span>
+
+      <span class="stat-status">
+        <span class="status-dot"></span>
+        OTHER IN PROGRESS
+      </span>
+
+    </div>
+
+    <div class="stats-signal">
+      <span></span>
+    </div>
+
+  </section>
+
+
+  <!-- ================= INTRO ================= -->
+
+  <section class="section intro-section">
+
+    <div class="section-head reveal">
+
+      <p
+        class="eyebrow"
+        data-en="The Idea"
+        data-ar="الفكرة"
+      >
+        The Idea
+      </p>
+
+      <h2
+        data-en="More than a skill list."
+        data-ar="أكتر من مجرد قائمة مهارات."
+      >
+        More than a skill list.
+      </h2>
+
+      <p
+        data-en="A good portfolio should show how you think, what you build, and why the work matters."
+        data-ar="الـ Portfolio القوي المفروض يوضح طريقة تفكيرك، وإيه اللي بتبنيه، وليه الشغل ده مهم."
+      >
+        A good portfolio should show how you think, what you build, and why the work matters.
+      </p>
+
+    </div>
+
+
+    <div class="intro-grid">
+
+      <article class="intro-card reveal">
+
+        <span class="card-index">
+          01
+        </span>
+
+        <h3
+          data-en="Build"
+          data-ar="ابني"
+        >
+          Build
+        </h3>
+
+        <p
+          data-en="I prefer turning ideas into working interfaces instead of leaving them as concepts."
+          data-ar="أفضل أحول الأفكار لحاجات شغالة بدل ما تفضل مجرد أفكار."
+        >
+          I prefer turning ideas into working interfaces instead of leaving them as concepts.
+        </p>
+
+      </article>
+
+
+      <article class="intro-card reveal">
+
+        <span class="card-index">
+          02
+        </span>
+
+        <h3
+          data-en="Learn"
+          data-ar="اتعلم"
+        >
+          Learn
+        </h3>
+
+        <p
+          data-en="I learn by building, testing, breaking things, and improving them."
+          data-ar="بتعلم عن طريق البناء والتجربة والغلط والتحسين."
+        >
+          I learn by building, testing, breaking things, and improving them.
+        </p>
+
+      </article>
+
+
+      <article class="intro-card reveal">
+
+        <span class="card-index">
+          03
+        </span>
+
+        <h3
+          data-en="Connect"
+          data-ar="اربط"
+        >
+          Connect
+        </h3>
+
+        <p
+          data-en="Frontend, data, teams, and real projects become more useful when they work together."
+          data-ar="الـ Frontend والبيانات والفرق والمشاريع الحقيقية بتكون أقوى لما تشتغل مع بعض."
+        >
+          Frontend, data, teams, and real projects become more useful when they work together.
+        </p>
+
+      </article>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= CURRENTLY BUILDING ================= -->
+
+  <section class="section">
+
+    <div class="building-panel reveal">
+
+      <div class="building-top">
+
+        <div>
+
+          <p
+            class="eyebrow"
+            data-en="Currently Building"
+            data-ar="ببني حاليًا"
+          >
+            Currently Building
+          </p>
+
+          <h2>
+            More
+            <span
+              class="glow"
+              data-en="in transit."
+              data-ar="لسه في الطريق."
+            >
+              in transit.
+            </span>
+          </h2>
+
+        </div>
+
+        <div class="live-status">
+
+          <span class="status-dot"></span>
+
+          <span
+            data-en="ACTIVE"
+            data-ar="نشط"
+          >
+            ACTIVE
+          </span>
+
+        </div>
+
+      </div>
+
+
+      <div class="building-grid">
+
+        <div class="building-item">
+
+          <span class="building-number">
+            01
+          </span>
+
+          <div>
+
+            <h3
+              data-en="Web Development"
+              data-ar="تطوير الويب"
+            >
+              Web Development
+            </h3>
+
+            <p
+              data-en="Building polished interfaces and interactive experiences."
+              data-ar="بناء واجهات احترافية وتجارب تفاعلية."
+            >
+              Building polished interfaces and interactive experiences.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div class="building-item">
+
+          <span class="building-number">
+            02
+          </span>
+
+          <div>
+
+            <h3
+              data-en="Data Analysis"
+              data-ar="تحليل البيانات"
+            >
+              Data Analysis
+            </h3>
+
+            <p
+              data-en="Growing deeper into SQL, Python, data analysis, and structured problem solving."
+              data-ar="التعمق في SQL وPython وتحليل البيانات وحل المشكلات بشكل منظم."
+            >
+              Growing deeper into SQL, Python, data analysis, and structured problem solving.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div class="building-item">
+
+          <span class="building-number">
+            03
+          </span>
+
+          <div>
+
+            <h3
+              data-en="Team Projects"
+              data-ar="مشاريع الفرق"
+            >
+              Team Projects
+            </h3>
+
+            <p
+              data-en="Turning collaboration, deadlines, and ideas into shipped work."
+              data-ar="تحويل التعاون والمواعيد النهائية والأفكار إلى شغل منشور."
+            >
+              Turning collaboration, deadlines, and ideas into shipped work.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= VENTURES ================= -->
+
+  <section class="section ventures-section">
+
+    <div class="section-head reveal">
+
+      <p
+        class="eyebrow"
+        data-en="Ventures"
+        data-ar="المشاريع والفرق"
+      >
+        Ventures
+      </p>
+
+      <h2
+        data-en="Two teams. One working mindset."
+        data-ar="فريقان. وعقلية عمل واحدة."
+      >
+        Two teams. One working mindset.
+      </h2>
+
+    </div>
+
+
+    <div class="venture-grid">
+
+      <article class="venture-card reveal">
+
+        <span class="card-index">
+          01
+        </span>
+
+        <h3>
+          Chameleon Works
+        </h3>
+
+        <p
+          data-en="A full-stack development studio I co-founded. I focus on frontend delivery and building interfaces for real projects."
+          data-ar="استوديو تطوير متكامل شاركت في تأسيسه. أركز فيه على الواجهات الأمامية وبناء واجهات لمشاريع حقيقية."
+        >
+          A full-stack development studio I co-founded. I focus on frontend delivery and building interfaces for real projects.
+        </p>
+
+      </article>
+
+
+      <article class="venture-card reveal">
+
+        <span class="card-index">
+          02
+        </span>
+
+        <h3>
+          HACKTIVTORS
+        </h3>
+
+        <p
+          data-en="A hackathon-driven development team where I build under pressure, collaborate, and work toward real deadlines."
+          data-ar="فريق تطوير موجه للهاكاثونات، ببني فيه تحت ضغط الوقت وبشتغل مع الفريق للوصول لنتيجة حقيقية."
+        >
+          A hackathon-driven development team where I build under pressure, collaborate, and work toward real deadlines.
+        </p>
+
+      </article>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= CTA ================= -->
+
+  <section class="section final-cta">
+
+    <div class="cta-box reveal">
+
+      <p
+        class="eyebrow"
+        data-en="Next Signal"
+        data-ar="الإشارة التالية"
+      >
+        Next Signal
+      </p>
+
+      <h2
+        data-en="Let's build something real."
+        data-ar="خلينا نبني حاجة حقيقية."
+      >
+        Let's build something real.
+      </h2>
+
+      <p
+        data-en="Have an idea, a project, or a collaboration in mind?"
+        data-ar="عندك فكرة أو مشروع أو تعاون في بالك؟"
+      >
+        Have an idea, a project, or a collaboration in mind?
+      </p>
+
+      <a
+        href="contact.html"
+        class="btn btn-primary"
+        data-en="Get In Touch ↗"
+        data-ar="تواصل معايا ↗"
+      >
+        Get In Touch ↗
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= FOOTER ================= -->
+
+  <footer class="site-footer">
+
+    <div class="footer-inner">
+
+      <div>
+
+        <p class="footer-brand">
+          Omar Mohamed
+        </p>
+
+        <p
+          class="footer-tag"
+          data-en="Frontend Developer · Cairo, Egypt"
+          data-ar="مطور واجهات · القاهرة، مصر"
+        >
+          Frontend Developer · Cairo, Egypt
+        </p>
+
+      </div>
+
+
+      <ul class="footer-links">
+
+        <li>
+          <a href="index.html">
+            Home
+          </a>
+        </li>
+
+        <li>
+          <a href="why.html">
+            Why Me
+          </a>
+        </li>
+
+        <li>
+          <a href="work.html">
+            Work
+          </a>
+        </li>
+
+        <li>
+          <a href="contact.html">
+            Contact
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+
+    <div class="footer-meta">
+
+      <span>
+        © 2026 Omar Mohamed
+      </span>
+
+      <span
+        data-en="Built signal-first."
+        data-ar="بُني بمنطق الإشارة أولًا."
+      >
+        Built signal-first.
+      </span>
+
+    </div>
+
+  </footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
